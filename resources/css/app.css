@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+
+.bg-accent { background-color: #C39BE1; }
+.bg-beige { background-color: #F7F3E9; }
+.bg-dark { background-color: #2E2B26; }
+.text-lavender { color: #E8DFFF; }
+.text-dark { color: #2E2B26; }
+.text-beige { color: #F7F3E9; }
+.text-accent { color: #C39BE1; }
+
+
+.hover\:text-lavender:hover { color: #E8DFFF; }
+.hover\:text-dark:hover { color: #2E2B26; }
+.hover\:text-beige:hover { color: #F7F3E9; }
+.hover\:bg-accent:hover { background-color: #C39BE1; }
+.hover\:bg-beige:hover { background-color: #F7F3E9; }
+.hover\:bg-dark:hover { background-color: #2E2B26; }
+.hover\:bg-lavender:hover { background-color: #E8DFFF; }
+
+.hover\:bg-accent:hover { background-color: #C39BE1; }
+.hover\:bg-beige:hover { background-color: #F7F3E9; }
+.hover\:text-dark:hover { color: #2E2B26; }
+.hover\:text-lavender:hover { color: #E8DFFF; }
+
